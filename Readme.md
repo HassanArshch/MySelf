@@ -14,7 +14,10 @@ Play Store Developer Page - [Check out my live apps](https://play.google.com/sto
 
 Some of my Recent works:
 [Idle game project currently live in alpha testing on Itch](https://regohole.itch.io/regosland)
+
 [My 2d puzzle adventure game in unity](https://youtu.be/MzYjOddkABM?si=4vLYOsN4LLMC-htP)
+
 [3d character controller using inverse kinematics and no Animations](https://youtu.be/YUMVgMloixE?si=HJ4b-mffx2oy_Zbc)
+
 [My 9 grid tic tac toe puzzle game on playstore](https://play.google.com/store/apps/details?id=com.OrbitZero.SuperTicTacToe)
 
